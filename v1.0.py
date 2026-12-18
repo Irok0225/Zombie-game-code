@@ -4,7 +4,7 @@ def typewriter(text, delay=0.03):
     for char in str(text):
         print(char, end="", flush=True)
         time.sleep(delay)
-    print()  # Indented so it prints a newline after the text finishes
+    print() 
 
 
 def display_map(city_map, player_row, player_col):
